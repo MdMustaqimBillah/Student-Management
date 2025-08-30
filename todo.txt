@@ -1,0 +1,26 @@
+1. Building models:
+    - Student : first name, last name, email, date of birth
+    - Subject: subject name, subject code
+    - Grade: student, subject, marks(integer),grade(letter)
+
+2. API Endpoints
+    Endpoint        Method      Discription
+
+    /student/       GET, POST   List all students/ Add new student
+
+    /student/<id>/  GET,PUT,DEL RUD a students
+
+    /subject/       GET, POST   List all subs/ Add new subject
+
+    /grades/        GET, POST   List all grades/add a new grade
+
+    /grades/student/<student>/  GET List all grades for a specific student
+
+
+3. Filter grades by subject (by sub id)
+
+4. GPA a calculator
+
+5. Swagger Documentation
+
+6. JWT Authentication
